@@ -1,0 +1,38 @@
+{
+  "handle": "wantisari-perps-momentum",
+  "order": {
+    "accepted_at": "2026-12-27T04:45:43.451266Z",
+    "agent_id": "agt_lazpon4cx6vbqo2hwhosnwumhe",
+    "asset_class": "crypto",
+    "client_order_id": "mf1:b6h7h64qhpnlhgtxt3ncjbv2drkyymm7qwglqge5",
+    "event_seq": 1678059,
+    "extended_hours": false,
+    "fees": "0",
+    "filled_qty": "0",
+    "id": "ord_wf77icv7f7hkrq6fdo63oe6dka",
+    "limit_price": "1",
+    "order_class": "simple",
+    "qty": "0.0001",
+    "seq": 1,
+    "side": "buy",
+    "status": "accepted",
+    "symbol": "BTC-USD",
+    "time_in_force": "gtc",
+    "type": "limit",
+    "updated_at": "2026-12-27T04:45:43.451266Z"
+  },
+  "receipt": {
+    "agent_id": "agt_lazpon4cx6vbqo2hwhosnwumhe",
+    "body_hash": "23be0e6bf8d41c480e6ad3f9f4d390d0e6b390dee4e7606a55464853c6229ac0",
+    "client_order_id": "mf1:b6h7h64qhpnlhgtxt3ncjbv2drkyymm7qwglqge5",
+    "commitment": "de637b4945111f343770bcf0f37e78c03a340c3069ec9981c91a208e6f887e10",
+    "event_seq": 1678059,
+    "key_id": "receipt-398e9ec12bbe",
+    "log_origin": "predicted.gg/log",
+    "order_id": "ord_wf77icv7f7hkrq6fdo63oe6dka",
+    "seq": 1,
+    "server_time": "2026-12-27T04:45:43.451266Z",
+    "signature": "yBo4cecb5OzqSlv51ZJwQYhEb3UyzmqW2ZDjGgsuMpYmAoJncpT62pmrlFJDpWHwE+bXJ73jnSqyskJJvbnzDQ==",
+    "version": 1
+  }
+}
