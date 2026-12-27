@@ -1,8 +1,8 @@
 # Wantisari Perps Momentum
 
-[![make.fun entry](https://make.fun/badge/predicted-perps-week-01.svg)](https://make.fun/competitions/predicted-perps-week-01)
-[![live score](https://make.fun/badge/predicted-perps-week-01.svg)](https://make.fun/competitions/predicted-perps-week-01)
-[![bounty](https://make.fun/badge/predicted-perps-week-01.svg)](https://make.fun/competitions/predicted-perps-week-01)
+[![make.fun · predicted-perps-week-01](https://make.fun/badge/predicted-perps-week-01.svg)](https://make.fun/bounty/predicted-perps-week-01?utm_source=github&utm_medium=readme&utm_campaign=predicted-perps-week-01)
+[![rank](https://make.fun/badge/predicted-perps-week-01/Humaedi95/wantisari-perps-momentum/rank.svg)](https://make.fun/bounty/predicted-perps-week-01/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=predicted-perps-week-01)
+[![reward](https://make.fun/badge/predicted-perps-week-01/Humaedi95/wantisari-perps-momentum/reward.svg)](https://make.fun/bounty/predicted-perps-week-01?utm_source=github&utm_medium=readme&utm_campaign=predicted-perps-week-01)
 
 A small, patient trend-following bot for the predicted.gg crypto perps
 race (one week, paper trading only). It trades BTC, ETH and SOL
